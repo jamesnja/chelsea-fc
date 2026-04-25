@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chelsea Squad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 id="main-heading">Chelsea Squad</h1>
+
+    <!-- Controls -->
+    <input type="text" id="search" placeholder="Search player...">
+
+    <div class="filters">
+        <button data-position="All">All</button>
+        <button data-position="Defender">Defenders</button>
+        <button data-position="Midfielder">Midfielders</button>
+        <button data-position="Winger">Wingers</button>
+    </div>
+
+    <button id="toggle-mode">Toggle Dark/Light</button>
+
+    <!-- Loader -->
+    <div id="loader">Loading squad...</div>
+
+    <!-- Squad -->
+    <div id="squad-container"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

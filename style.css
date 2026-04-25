@@ -1,0 +1,91 @@
+body {
+    background-color: #001f5b;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+}
+
+.light-mode {
+    background-color: #f4f4f4;
+    color: #111;}
+h1 {
+    color: #dba111;
+}
+
+#search {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+.filters button {
+    margin: 5px;
+    padding: 8px 12px;
+    background-color: #034694;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#toggle-mode {
+    margin-top: 10px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#loader {
+    display: none;
+    font-size: 18px;
+    margin: 20px 0;}
+#squad-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.player-card {
+    background-color: #034694;
+    border-left: 5px solid #dba111;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.player-card:hover {
+    transform: scale(1.05);
+}
+
+.player-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.player-name {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.player-position {
+    font-size: 14px;
+    opacity: 0.8;
+}
+#formation {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+}
+
+.row div {
+    background: #034694;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 8px;
+}
